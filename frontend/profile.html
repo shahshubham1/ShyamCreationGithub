@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Profile | Shyam Creation</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<style>
+
+.profile-page{
+    padding:50px 5%;
+}
+
+.profile-card{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.profile-info{
+    margin-top:20px;
+}
+
+.profile-info p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.address-section{
+    margin-top:30px;
+}
+
+.address-section textarea{
+    width:100%;
+    min-height:100px;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+.profile-actions{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.logout-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+.orders-btn{
+    text-decoration:none;
+}
+
+.saved-address{
+    margin-top:15px;
+    background:#f5f5f5;
+    padding:15px;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>Shyam Creation</h2>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="orders.html">Orders</a>
+
+</nav>
+
+</header>
+
+<section class="profile-page">
+
+<div class="profile-card">
+
+<h1>My Profile</h1>
+
+<div class="profile-info">
+
+<p>
+<strong>Name:</strong>
+<span id="profileName"></span>
+</p>
+
+<p>
+<strong>Email:</strong>
+<span id="profileEmail"></span>
+</p>
+
+</div>
+
+<div class="address-section">
+
+<h3>Shipping Address</h3>
+
+<textarea
+id="addressInput"
+placeholder="Enter shipping address">
+</textarea>
+
+<button
+class="btn"
+onclick="saveAddress()">
+
+Save Address
+
+</button>
+
+<div
+id="savedAddress"
+class="saved-address">
+
+</div>
+
+</div>
+
+<div class="profile-actions">
+
+<a
+href="orders.html"
+class="btn orders-btn">
+
+My Orders
+
+</a>
+
+<button
+class="logout-btn"
+onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/profile.js"></script>
+
+</body>
+</html>

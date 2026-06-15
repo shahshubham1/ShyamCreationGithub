@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Shyam Creation</title>
+
+<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header class="admin-header">
+    <h2>Shyam Creation Admin</h2>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<section class="stats">
+
+<div class="card">
+    <h3>Total Users</h3>
+    <p id="usersCount">0</p>
+</div>
+
+<div class="card">
+    <h3>Total Products</h3>
+    <p id="productsCount">0</p>
+</div>
+
+<div class="card">
+    <h3>Total Orders</h3>
+    <p id="ordersCount">0</p>
+</div>
+
+</section>
+
+<section class="add-product">
+
+<h2>Add Product</h2>
+
+<form id="productForm">
+
+<input type="text" id="name" placeholder="Product Name" required>
+<input type="text" id="category" placeholder="Category" required>
+<input type="number" id="price" placeholder="Price" required>
+<input type="text" id="image" placeholder="Image URL" required>
+
+<button type="submit">Add Product</button>
+
+</form>
+
+</section>
+
+<section class="products">
+
+<h2>All Products</h2>
+
+<div id="productList"></div>
+
+</section>
+
+<section class="orders">
+
+<h2>All Orders</h2>
+
+<div id="ordersList"></div>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
